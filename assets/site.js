@@ -27,13 +27,14 @@
     const p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
     bar.style.setProperty('--p', p.toFixed(4));
     timeEl.textContent = timeLeft(p);
-    const next = stops.find((el) => el.getBoundingClientRect().top > innerHeight * 0.4);
+    const next = window.deck ? window.deck.next() : stops.find((el) => el.getBoundingClientRect().top > innerHeight * 0.4);
     nextEl.textContent = (next || stops[stops.length - 1]).dataset.stop;
   };
   const queue = () => { if (!queued) { queued = true; requestAnimationFrame(updateSign); } };
   addEventListener('scroll', queue, { passive: true });
   addEventListener('resize', queue);
   document.addEventListener('toggle', queue, true);
+  document.addEventListener('sheetchange', queue);
   updateSign();
 
   /* How it works: send a question down the line */
@@ -123,9 +124,13 @@
     if (wanted) play(); else video.pause();
   });
   new IntersectionObserver(([e]) => {
+    if (window.deck) return;
     if (e.isIntersecting && wanted) play();
     else if (!e.isIntersecting) video.pause();
   }, { threshold: 0.35 }).observe(video);
+  document.addEventListener('sheetchange', (e) => {
+    if (e.detail.sheet.contains(video) && wanted) play(); else video.pause();
+  });
   label();
 
   /* Day and night colours */
