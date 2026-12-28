@@ -20,7 +20,7 @@
 ## Open source
 
 - [Agent Office](https://github.com/mayurbavisiya/agent-office): Claude Code plugin that shows what every session and subagent is doing and what it costs
-- Nightshift: plans and runs autonomous coding agent shifts; started with a colleague, who leads it. Mayur's merged pull requests are #350, #353 and #488
+- [Nightshift](https://github.com/mayurbavisiya/nightshift) (Mayur's fork): plans and runs autonomous coding agent shifts; started with a colleague, who leads it. Mayur's merged pull requests are #350, #353 and #488
 - [local-pageindex](https://github.com/mayurbavisiya/local-pageindex): RAG without a vector database, running on your own machine
 
 ## Recommendations
