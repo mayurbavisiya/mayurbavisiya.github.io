@@ -1,0 +1,30 @@
+# Mayur Bavisiya
+
+> AI engineer and AI architect based in Dubai, working in Dubai and Abu Dhabi, UAE, with 12 years of software engineering experience. Builds LLM applications, RAG pipelines and AI agents for banking, defence and geospatial, government and proptech. Also written as Mayur Bavisia.
+
+- Current role: AI Engineer, AI Innovation Hub, First Abu Dhabi Bank (FAB), Abu Dhabi, since July 2026
+- Also: Software and AI Architect, freelance through Toptal, since July 2022
+- Location: based in Dubai; works in Dubai and Abu Dhabi, United Arab Emirates
+- Contact: mayur.bavisiya@gmail.com, +971 52 915 5562
+
+## Experience
+
+- First Abu Dhabi Bank (banking, July 2026 to now): generative AI platform for personalised marketing with GPT-4.1, GPT-Image-2, LangChain, Databricks and shared MCP servers
+- Space42, formerly Bayanat (defence and geospatial, January 2024 to June 2026): LangGraph agents and RAG over satellite data for gIQ, STAC APIs, Kafka and Airflow pipelines
+- Huspy (proptech, January 2023 to January 2024): led backend development of the Super-Agent platform for Spain and the UAE in Kotlin and Spring Boot
+- Toptal (freelance, July 2022 to now): RAG pipelines, LangGraph agents and FastAPI services for multiple clients
+- Kindred Group (online gaming, Stockholm, July to December 2022): session and wallet APIs, incident and release manager
+- Dubai Police (government, February 2017 to July 2022): location updates for more than 1 million vehicles with Kafka and Elasticsearch, and single sign-on that cut cost by around 60%
+- Sterlite Technologies and NJ Group (telecom and finance, India, October 2014 to January 2017): billing engine, workflow and portfolio systems
+
+## Open source
+
+- [Agent Office](https://github.com/mayurbavisiya/agent-office): Claude Code plugin that shows what every session and subagent is doing and what it costs
+- [Nightshift](https://github.com/orwa-mahmoud/nightshift): plans and runs autonomous coding agent shifts; started with colleague Orwa Mahmoud, who leads it. Mayur's merged pull requests are #350, #353 and #488
+- [local-pageindex](https://github.com/mayurbavisiya/local-pageindex): RAG without a vector database, running on your own machine
+
+## Profiles
+
+- [Website](https://mayurbavisiya.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/mayurbavisiya/)
+- [GitHub](https://github.com/mayurbavisiya)
