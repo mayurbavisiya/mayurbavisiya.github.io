@@ -278,7 +278,8 @@ h1 { font-size: clamp(2.6rem, 1.2rem + 5.4vw, 5.75rem); font-weight: 900; line-h
 .m-dots circle { fill: #fff; stroke: var(--ink); stroke-width: 4; }
 .prs { margin-top: .4rem; }
 .prs li + li { margin-top: .3rem; }
-.prs a { display: inline-block; padding-block: .15rem; font-weight: 700; }
+.prs li { position: relative; padding-left: 1.4rem; font-weight: 700; }
+.prs li::before { content: ""; position: absolute; left: 0; top: .55em; width: .6rem; height: .3rem; border-radius: 2px; background: var(--blue); }
 
 /* Quick answers */
 .faq { background: var(--bg); }
