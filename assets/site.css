@@ -256,6 +256,24 @@ h1 { font-size: clamp(2.6rem, 1.2rem + 5.4vw, 5.75rem); font-weight: 900; line-h
 .tools dt { font-size: 1.375rem; font-weight: 800; }
 .tools dd { margin-top: .9rem; }
 
+/* Recommendations */
+.said { background: var(--bg); }
+.quotes { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; margin-top: 2.25rem; }
+.quote { grid-column: span 5; display: flex; padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: var(--r); background: var(--bg-soft); transition: transform .25s cubic-bezier(.2, .8, .2, 1), box-shadow .25s; }
+.quote:nth-child(4n+1), .quote:nth-child(4n) { grid-column: span 7; }
+.quote:hover { transform: translateY(-4px); box-shadow: 0 18px 40px var(--shadow); }
+.q-lead { background: var(--blue); color: #fff; }
+.quote figure { display: flex; flex-direction: column; justify-content: space-between; gap: 1.75rem; margin: 0; }
+.quote blockquote { margin: 0; }
+.quote blockquote p { font-size: clamp(1.375rem, 1rem + 1.2vw, 1.9rem); font-weight: 700; line-height: 1.25; letter-spacing: -.015em; text-wrap: balance; }
+.quote figcaption { font-size: 1rem; line-height: 1.4; color: var(--muted); }
+.quote figcaption strong { display: block; font-size: 1.125rem; color: var(--fg); }
+.q-lead figcaption { color: #dfe5ff; }
+.q-lead figcaption strong { color: #fff; }
+.said .more { margin-top: 2rem; }
+.btn-blue { background: var(--blue); color: #fff; }
+.btn-blue:hover { background: var(--data); color: var(--ink); }
+
 /* Open source */
 .oss { background: var(--data); color: var(--ink); }
 .oss h2 { max-width: 20ch; }
@@ -335,6 +353,7 @@ h1 { font-size: clamp(2.6rem, 1.2rem + 5.4vw, 5.75rem); font-weight: 900; line-h
 
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .c-main, .c-data, .c-card { grid-column: span 2; grid-row: auto; }
+  .quote, .quote:nth-child(n) { grid-column: 1 / -1; }
   .c-plat, .c-ai { grid-column: span 1; }
   .cell { min-height: 12rem; }
   .c-main { min-height: 19rem; }
